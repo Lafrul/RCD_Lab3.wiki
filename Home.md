@@ -16,3 +16,5 @@ Entendido lo anterior en este laboratorio se va a explicar como construir una re
 ### 2.3 Tipología
 
 #### 2.3.1 Subneteo
+
+#### 2.3.2 Direccionamiento
