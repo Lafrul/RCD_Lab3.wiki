@@ -111,6 +111,14 @@ RACK 4
 * ISP_Esp
 * Patch Panel - Interconexion 4
 
+No todos los elementos que estan en el rack fueron usados en este proyecto como fue el caso del patch panel A y el Sitch Unisabana, se uso el Patch Panel B el cual se uso para este proyecto
+
+![image](https://github.com/user-attachments/assets/0ca3a178-1971-4157-a003-f4a4f96de3d1)
+![image](https://github.com/user-attachments/assets/ac63c70b-2fc6-4fc0-97b3-01e0a55adc1c)
+![image](https://github.com/user-attachments/assets/9aca4ac7-b9f6-4e68-ac58-c7429a0aade2)
+
+_Figura 7. Conexiones_
+
 ### 2.3 Tipología
 
 #### 2.3.1 Subneteo
