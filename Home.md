@@ -121,6 +121,18 @@ _Figura 7. Conexiones_
 
 ### 2.3 Tipología
 
+En este proyecto a diferencia del primer proyecto solo se usaron 2 tipologías de red LAN y WAN, siendo las redes LAN INTRANET_BOG, INTRANET_MAD, y DMZ, y la red WAN de Internet que como si conectaba todas la redes para hacer posible su comunicación.
+
+![image](https://github.com/user-attachments/assets/7a9f6f2a-9bab-4fa1-ae47-15081d4637e5)
+
+_Figura 8. VLAN INTRANET BOG_
+
+![image](https://github.com/user-attachments/assets/39a7b262-f0a6-439c-8d97-9945961978b5)
+
+_Figura 9. VLAN INTRANET MAD_
+
+En este proyecto también se hizo uso de las redes VLAN, que es la subdivisión de una red VLAN, las redes VLAN se hicieron en las redes INTRANET_BOG y INTRANET_MAD, la distribución de las redes VLAN se ilustran en las figuras _Figura 8. VLAN INTRANET BOG_ y _Figura 9. VLAN INTRANET MAD_.
+
 #### 2.3.1 Subneteo
 
 #### 2.3.2 Direccionamiento
