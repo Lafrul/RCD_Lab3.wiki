@@ -10,6 +10,7 @@ Entendido lo anterior en este laboratorio se va a explicar como construir una re
 
 ## 2. Montaje
 ### 2.1 Elementos de red
+![image](https://github.com/user-attachments/assets/5543c991-9e2f-4051-b7d4-da2cfb8aa7d2)
 
 ### 2.2 Sala de redes
 
