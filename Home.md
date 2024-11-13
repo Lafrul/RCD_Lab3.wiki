@@ -12,6 +12,60 @@ Entendido lo anterior en este laboratorio se va a explicar como construir una re
 ### 2.1 Elementos de red
 ![image](https://github.com/user-attachments/assets/5543c991-9e2f-4051-b7d4-da2cfb8aa7d2)
 
+_Figura 1. Topología de red_
+
+Intranet Bogota
+
+![image](https://github.com/user-attachments/assets/deffd0ff-0156-45fb-b380-4009f319202b)
+
+_Figura 2. Intranet Bogota_
+
+>1.  Dispositivos de red
+> > * 3 Switch - Capa 2
+> > * 1 Router - Capa 3
+>2. Nodos
+> > * Servidor
+> > * 4 Desktop
+> > * 2 Impresoras 
+
+DMZ
+
+![image](https://github.com/user-attachments/assets/fff287a5-fda4-49f2-a59b-d46b0ad671cf)
+
+_Figura 3. DMZ_
+
+>1.  Dispositivos de red
+> > * 1 Switch - Capa 2
+> > * 1 Router - Capa 3
+>2. Nodos
+> > * 3 Servidores
+
+Intranet MAD
+
+![image](https://github.com/user-attachments/assets/5bd9e7e5-dea9-4944-b157-6ad9986dbbe9)
+
+_Figura 4. Intranet MAD_
+
+>1.  Dispositivos de red
+> > * 2 Switch - Capa 2
+> > * 1 Multilayer Switch - Capa 3
+> > * 1 Router- Capa 3
+>2. Nodos
+> > * 4 Desktop
+> > * 2 Impresoras 
+
+Internet IPv4
+
+![image](https://github.com/user-attachments/assets/71014ba6-733f-4e89-bab2-edbd0c1459a1)
+
+_Figura 5. Internet IPv4_
+
+>1.  Dispositivos de red
+> > * 4 Router - Capa 3
+
+
+
+
 ### 2.2 Sala de redes
 
 ### 2.3 Tipología
