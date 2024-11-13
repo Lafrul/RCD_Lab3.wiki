@@ -68,6 +68,49 @@ _Figura 5. Internet IPv4_
 
 ### 2.2 Sala de redes
 
+![image](https://github.com/user-attachments/assets/85a72074-a26c-40b6-b21c-aeea3e3c831d)
+
+_Figura 6. Sala de Redes_
+
+![image](https://github.com/user-attachments/assets/150c7e4d-3817-4c77-a32c-614e5536bcb9)
+
+_Figura 6. Rack_
+
+En la _Figura 6. Rack_ se encuentran los siguientes dispositivos
+
+RACK 1
+* Switch Red Unisabana
+* SW_DMZ
+* Patch Panel A
+* Patch Panel B
+* Patch Panel C
+* R1_BOG (Router)
+* SW_Intranet
+* Patch Panel - Interconexion 1
+* Web server
+* DNS Server
+* Tracker Server
+
+RACK 2
+* ISP_BOG (Router)
+* SW2_Intranet
+* Patch Panel - Interconexion 2
+
+RACK 3
+* ISP_FL
+* ISP_Net
+* SW3_Intranet
+* Patch Panel - Interconexion 3
+* DHCP Server
+
+RACK 4
+* SW4_Intranet
+* SW5_Intranet
+* Multilayer Switch
+* R2_Esp
+* ISP_Esp
+* Patch Panel - Interconexion 4
+
 ### 2.3 Tipología
 
 #### 2.3.1 Subneteo
