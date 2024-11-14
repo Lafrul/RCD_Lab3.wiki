@@ -217,7 +217,21 @@ Vale la pena aclarar que el comando ipv6 unicast-routing y el comando sdm prefer
 
 #### 3.1.2 Configuración básica de hosts
 
+Para la configuración básica de los computadores personales y las impresoras simplemente se activó la asignación dinámica como se ve en la Figura 13. para que eventualmente, al momento de hacer la configuración del stateless SLAAC con DHCP, estos dispositivos pudieran recibir automáticamente toda la información necesaria. Este proceso se llevó a cabo en la pestaña de desktop, dentro de la aplicación de IP Configuration y dentro de la sección de IPv6 configuration.
 
+![image](https://github.com/user-attachments/assets/84f49b6b-83c6-4145-9e19-03db0fbc0173)
+
+_Figura 13. Configuración básica de computadores e impresoras_
+
+#### 3.1.3 Configuración básica servidores
+
+Por otro lado, para configurar todos los servidores de la red, se les hizo una asignación estática, por lo que en la misma pestaña, aplicación de configuración para IPv6 que los demás hosts, en vez de activar la asignación dinámica, simplemente se realizó la asignación previamente definida en la tabla de direccionamiento, como se puede observar a continuación.
+
+![image](https://github.com/user-attachments/assets/a0b680cc-9870-4df3-adbc-7d132d1e9e7e)
+
+_Figura 13. Configuración básica de servidores_
+
+### 3.2 Configuración avanzada y creación de VLANs
 
 ## Referencias
 
