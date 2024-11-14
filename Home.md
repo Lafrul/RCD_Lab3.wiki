@@ -313,7 +313,11 @@ _Figura 22. Configuración protocolo OSPF_
 
 #### 3.3.4 Redistribución
 
+Debido a que en la parte de la red que funciona con el protocolo de red IPv6 se estan utilizando dos protocolos de enrutamiento diferentes (EIGRPv6 y OSPFv2) fue necesario también implementar una redistribución para que ambos protocolos pudieran funcionar al mismo tiempo. La redistribución logra que los dos protocolos coexistan intercambiando la información de enrutamiento entre ellos y traduciéndola a las métricas de cada uno respectivamente. Esto se debe configurar en ambos protocolos dentro de los routers ISP_BOG e IPS_ESP como se ve a continuación.
 
+![image](https://github.com/user-attachments/assets/1530ce0d-4d7d-4b93-ae4c-5040f4fa570c)
+
+_Figura 23. Configuración redistribución_
 
 #### 3.3.5 Configuración protocolo SNMP
 
