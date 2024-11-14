@@ -265,7 +265,51 @@ _Figura 18. Configuración avanzada del servidor DNS_
 
 ### 3.3 Configuración de protocolos
 
+#### 3.3.1 Configuración protocolo de Tunneling
 
+#### 3.3.2 Configuración protocolo EIGRPv6
+
+#### 3.3.3 Configuración protocolo OSPFv2 y OSPF
+
+#### 3.3.4 Redistribución
+
+#### 3.3.5 Configuración protocolo SNMP
+
+#### 3.3.6 Access lists
+
+### 3.4 Creación y configuración de la solución "Tracker"
+
+TU PARTE
+
+### 3.5 Verificación
+
+#### 3.5.1 Verificación routers y switches
+
+#### 3.5.2 Verificación stateless SLAAC con servidor DHCP
+
+#### 3.5.3 Verificación VLANs
+
+#### 3.5.4 Verificación conectividad entre VLANs
+
+#### 3.5.5 Verificación servidores web y DNS
+
+#### 3.5.6 Verificación Tunneling
+
+#### 3.5.7 Verificación protocolos de enrutamiento
+
+#### 3.5.8 Verificación protocolo SNMP
+
+#### 3.5.9 Verificación access lists
+
+#### 3.5.10 Verificación "Tracker"
+
+TU PARTE
+
+## 4. Resultados y análisis
+
+TU PARTE
+
+## 5. Conclusiones, retos y recomendaciones
 
 ## Referencias
 
