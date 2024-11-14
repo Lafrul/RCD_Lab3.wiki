@@ -163,6 +163,60 @@ Como tercer y ultimo paso de la configuración básica, se activo la asignación
 
 #### 3.1.1 Configuración básica de switches y routers
 
+Para hacer la configuración básica de los switches, routers y multilayer switch, se utilizó la pestaña de CLI (_Command Line Interface_) para asignarle a los dispositivos un hostname, una contraseña de consola, una contraseña de Telnet, una contraseña de Enable, un banner y una puerta de enlace predeterminada. Así mismo, en los routers también se activaron las interfaces necesarias y se les asignaron las direcciones IP y prefijos o máscaras de subred. Para llevar esto a acabo se utilizaron comandos como los que se ven a continuación. [4]
+
+enable
+
+conf t
+
+hostname "Nombre"
+
+enable secret Cisco1
+
+line console 0
+
+password Cisco1
+
+login
+
+line vty 0 15
+
+login
+
+exit
+
+banner motd #Soy el dispositivo "Nombre"#
+
+ipv6 unicast-routing
+
+in range fa0/1-24
+
+no shutdown
+
+**Para configurar la puerta de enlace en switches y multilayer switch:**
+
+sdm prefer dual-ipv4-and-ipv6 default
+
+do reload
+
+ipv6 route ::/0 2001:1200:B23:4::1
+
+**Para routers:**
+
+interface Se0/0/0
+
+no shutdown
+
+ipv6 add 2001:1200:C13:1::1/64
+
+**Para guardar la configuración:**
+
+copy running-config startup-config
+
+Vale la pena aclarar que el comando ipv6 unicast-routing y el comando sdm prefer dual-ipv4-and-ipv6 default para los switches son pertinentes para poder utilizar con total tranquilidad y libertad el protocolo IPv6 en estos dispositivos. Además, adjunto a la tarea se encuentra un archivo con las configuraciones más detalladas de cada uno de estos dispositivos. [5]
+
+#### 3.1.2 Configuración básica de hosts
+
 
 
 ## Referencias
@@ -174,3 +228,5 @@ Como tercer y ultimo paso de la configuración básica, se activo la asignación
 [3] 
 
 [4] J. M. Aranda, "Lecture#3-Part-2", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
+
+[5] MarkNET. Cómo habilitar el soporte de IPv6 en un Switch | SDM PREFER. (24 de enero de 2023). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=g-CmLdWMDM8
