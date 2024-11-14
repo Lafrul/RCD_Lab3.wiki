@@ -229,9 +229,29 @@ Por otro lado, para configurar todos los servidores de la red, se les hizo una a
 
 ![image](https://github.com/user-attachments/assets/a0b680cc-9870-4df3-adbc-7d132d1e9e7e)
 
-_Figura 13. Configuración básica de servidores_
+_Figura 14. Configuración básica de servidores_
 
 ### 3.2 Configuración avanzada y creación de VLANs
+
+#### 3.2.1 Configuración avanzada stateless SLACC con servidor DHCP
+
+Como ya se explicó anteriormente en el inciso 2.3.2 de direccionamiento, se eligió el método de stateless SLACC con servidor DHCP para hacer la asignación dinámica para los dispositivos que lo necesitaran. Esto con el fin de que los disposit5ivos fueran capaces de acceder al servicio DNS mientras que la dirección IPv6 se asigna con SLAAC utilizando EUI64, el cual es un proceso que genera la dirección IPv6 a partir de la dirección MAC. [2]
+
+En los routers R1_BOG y R2_ESP se configuraron los DHCP pools para cada VLAN únicamente con la dirección del servidor DNS y el nombre del dominio como se ve en la siguiente imagen.
+
+![image](https://github.com/user-attachments/assets/f082cf37-a799-423d-b44e-52d0474e7333)
+
+_Figura 15. DHCP pools R1_BOG_
+
+![image](https://github.com/user-attachments/assets/53c2e1c0-70bd-4f04-89cd-e240df06befd)
+
+_Figura 16. DHCP pools R2_ESP_
+
+Estas configuraciones luego se asignaron a las interfaces de las VLANs correspondientes.
+
+#### 3.2.2 Configuración avanzada servidores web y DNS
+
+
 
 ## Referencias
 
