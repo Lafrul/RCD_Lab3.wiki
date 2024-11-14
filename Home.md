@@ -231,7 +231,7 @@ Por otro lado, para configurar todos los servidores de la red, se les hizo una a
 
 _Figura 14. Configuración básica de servidores_
 
-### 3.2 Configuración avanzada y creación de VLANs
+### 3.2 Configuración avanzada
 
 #### 3.2.1 Configuración avanzada stateless SLACC con servidor DHCP
 
@@ -250,6 +250,20 @@ _Figura 16. DHCP pools R2_ESP_
 Estas configuraciones luego se asignaron a las interfaces de las VLANs correspondientes.
 
 #### 3.2.2 Configuración avanzada servidores web y DNS
+
+Además de las configuraciones básicas de los servidores, fue necesario activar los servicios indicados en cada uno de ellos para cumplir con los requerimientos de este proyecto. En el servidor web, por un lado se activaron los servicios de HTTP y HTTPS en la pestaña de Services del servidor y dentro del File Manager, se modifico el archivo index.html para que se mostrará la pagina web creada para mostrar en la simulación. Esta configuración se ve a continuación.
+
+![image](https://github.com/user-attachments/assets/5830cf37-ca01-4a4c-9aeb-aec50f269c43)
+
+_Figura 17. Configuración avanzada del servidor web_
+
+Por otro lado, en el servidor DNS se activó el servicio de DNS en la misma pestaña de Services y se creó el nombre del dominio como se puede observar en la siguiente imagen.
+
+![image](https://github.com/user-attachments/assets/46105482-384f-4061-9607-72a697371f37)
+
+_Figura 18. Configuración avanzada del servidor DNS_
+
+### 3.3 Configuración de protocolos
 
 
 
