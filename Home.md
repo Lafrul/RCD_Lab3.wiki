@@ -63,9 +63,6 @@ _Figura 5. Internet IPv4_
 1.  Nodos intermedios:
     * 4 Router - Capa 3
 
-
-
-
 ### 2.2 Sala de redes
 
 ![image](https://github.com/user-attachments/assets/85a72074-a26c-40b6-b21c-aeea3e3c831d)
@@ -153,6 +150,20 @@ Vale la pena aclarar que los únicos dispositivos que se configuraron con protoc
 ## 3. Configuración y verificación
 
 ### 3.1 Configuración básica
+
+Para la configuración básica, en primer lugar, para los switches y routers se siguió la lista de pasos propuesta en las notas de clase que se observa a continuación. [4]
+
+![image](https://github.com/user-attachments/assets/a4726b58-7bbb-404a-a30e-cfb513aa09bc)
+
+_Figura 12. Pasos para configuración básica de switches y routers_
+
+En segundo lugar, a los servidores se les asignó de manera estática sus direcciones IPv6, prefijos, puertas de enlace predeterminadas y dirección IP del servidor DNS, las cuales se habían establecido con anterioridad en la tabla de direccionamiento.
+
+Como tercer y ultimo paso de la configuración básica, se activo la asignación automática de los demás nodos terminales para que recibieran esta misma información pero de manera dinámica como ya se explicó anteriormente.
+
+### 3.1.1 Configuración básica de switches y routers
+
+
 
 ## Referencias
 
