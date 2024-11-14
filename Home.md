@@ -279,11 +279,19 @@ Para hacer la configuración del túnel, en primer lugar se identificaron los ro
 
 _Figura 19. Configuración protocolo Tunneling_
 
-El túnel se configuró como un túnel manual en el que se asignaron de forma estática los puntos de origen y destino para poder tener más control y seguridad sobre el tráfico que pasa a través del túnel. De esta manera se puede asegurar que los datos sean transportados de un lado a otro con una mayor eficiencia y más confiabilidad.
+El túnel se configuró como un túnel manual en el que se asignaron de forma estática los puntos de origen y destino para poder tener más control y seguridad sobre el tráfico que pasa a través del túnel. De esta manera se puede asegurar que los datos sean transportados de un lado a otro con una mayor eficiencia y más confiabilidad. 
 
 #### 3.3.2 Configuración protocolo EIGRPv6
 
+Se encontraron dos desafíos en el planteamiento de este proyecto para la parte del enrutamiento a través de la internet. Por un lado, era necesario utilizar protocolos tanto para IPv4 como para IPv6, pero además, uno de los requerimientos del proyecto buscaba que pudieran coexistir dos protocolos de enrutamiento diferentes dentro de la misma red. Por esta razón, se utilizaron tres protocolos, entre ellos el EIGRPv6, que se explica en esta sección. 
 
+El protocolo de enrutamiento EIGRPv6 se aplicó en todas las interfaces del router R1_BOG y en todas las interfaces del R2_ESP pero al mismo tiempo, también se implemento en las interfaces de los routers ISP_BOG e ISP_ESP que se conectan con los routers R1_BOG y R2_ESP respectivamente. EIGRP es un protocolo que utiliza el algoritmo distance vector para encontrar la mejor ruta y es ideal para redes o partes de la red relativamente simples. Esto se debe a que por una parte, este protocolo tiene una configuración más simple y rápida, por lo que se enfoca en cosas más simples como optimizar el tráfico, sin tener otros factores a tomar en cuenta como por ejemplo, las áreas de OSPF. Por estas razones, se eligió el protocolo EIGRPv6 para esta sección de la red que es un poco más simple que la parte de la internet. 
+
+Para hacer la configuración del protocolo simplemente se le asignó un identificador a cada uno de los routers en donde se configuró y se activó con el comando no shutdown. Después se procedió a aplicar el protocolo en cada una de las interfaces establecidas anteriormente.
+
+![image](https://github.com/user-attachments/assets/f092e5ef-bdb6-444f-8125-348e3f45fc6d)
+
+_Figura 20. Configuración protocolo EIGRPv6_
 
 #### 3.3.3 Configuración protocolo OSPFv2 y OSPF
 
@@ -342,3 +350,5 @@ TU PARTE
 [5] MarkNET. Cómo habilitar el soporte de IPv6 en un Switch | SDM PREFER. (24 de enero de 2023). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=g-CmLdWMDM8
 
 [6] “Implementing Tunneling for IPv6  [Support]”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/en/US/docs/ios-xml/ios/ipv6/configuration/15-1sg/ip6-tunnel.html
+
+[7] “Introducción a EIGRP”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.html
