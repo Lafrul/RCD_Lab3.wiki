@@ -132,6 +132,8 @@ En este proyecto también se hizo uso de las redes VLAN, que es la subdivisión 
 
 #### 2.3.1 Subneteo
 
+TU PARTE
+
 ![WhatsApp Image 2024-11-14 at 11 57 11_6ba465eb](https://github.com/user-attachments/assets/b22cd74e-0d27-4acc-9746-5d9c319f90a4)
 
 _Figura 10. Tabla de subneteo_
@@ -267,6 +269,10 @@ _Figura 18. Configuración avanzada del servidor DNS_
 
 #### 3.3.1 Configuración protocolo de Tunneling
 
+En el contexto en el que ocurre el proyecto, las intranets de Bogotá y de Madrid se interconectan completamente a través de la internet que esta totalmente implementada en IPv4. Debido a que hoy en día es una época de transición de IPv4 al nuevo y mejorado IPv6, existen diferentes estrategias de migración para que ambos protocolos puedan coexistir en las redes informáticas. Los protocolos que existen para esto son Dual Stack, en el que los dispositivos de red manejan IPv4 e IPv6 a la vez, Tunneling, en el que dos o más redes IPv6 se pueden interconectar a través de una red IPv4, y Translators, en el cual una red totalmente IPv4 se puede comunicar con una red totalmente IPv6 con la ayuda de un traductor (parecido a como funciona NAT en IPv4 para hacer traducciones entre direcciones privadas y públicas). [2]
+
+Para este proyecto se decidió implementar la estrategia de Tunneling debido a que, por su funcionamiento, es la que más se ajusta al requerimiento de la red para poder comunicar las dos intranets IPv6 a través de la internet IPv4. 
+
 #### 3.3.2 Configuración protocolo EIGRPv6
 
 #### 3.3.3 Configuración protocolo OSPFv2 y OSPF
@@ -310,6 +316,8 @@ TU PARTE
 TU PARTE
 
 ## 5. Conclusiones, retos y recomendaciones
+
+TU PARTE
 
 ## Referencias
 
