@@ -271,7 +271,13 @@ _Figura 18. Configuración avanzada del servidor DNS_
 
 En el contexto en el que ocurre el proyecto, las intranets de Bogotá y de Madrid se interconectan completamente a través de la internet que esta totalmente implementada en IPv4. Debido a que hoy en día es una época de transición de IPv4 al nuevo y mejorado IPv6, existen diferentes estrategias de migración para que ambos protocolos puedan coexistir en las redes informáticas. Los protocolos que existen para esto son Dual Stack, en el que los dispositivos de red manejan IPv4 e IPv6 a la vez, Tunneling, en el que dos o más redes IPv6 se pueden interconectar a través de una red IPv4, y Translators, en el cual una red totalmente IPv4 se puede comunicar con una red totalmente IPv6 con la ayuda de un traductor (parecido a como funciona NAT en IPv4 para hacer traducciones entre direcciones privadas y públicas). [2]
 
-Para este proyecto se decidió implementar la estrategia de Tunneling debido a que, por su funcionamiento, es la que más se ajusta al requerimiento de la red para poder comunicar las dos intranets IPv6 a través de la internet IPv4. 
+Para este proyecto se decidió implementar la estrategia de Tunneling debido a que, por su funcionamiento, es la que más se ajusta al requerimiento de la red para poder comunicar las dos intranets IPv6 a través de la internet IPv4. Este protocolo funciona encapsulando paquetes IPv6 en paquetes IPv4 para permitir el transporte del mismo a través de la internet. Sin embargo, para el funcionamiento de un túnel también se tuvo que implementar Dual Stack en unos de los routers. [2]
+
+Para hacer la configuración del túnel, en primer lugar se identificaron los routers de los bordes, en este caso ISP_BOG e ISP_ESP, los cuales serían las entradas y salidas del túnel. Por esta razón, estos dos routers fueron los que debían soportar Dual Stack, ya que por un lado estan conectados a la red IPv6 y por otro a la red IPv4. Además, ahi es en donde debe ocurrir el encapsulamiento del paquete IPv6. En estos dos routers se creo una interfaz de Tunnel0, al cual se le asignó una dirección IPv6 (mostradas en la tabla de direccionamiento), una interfaz de origen, una dirección IPv4 de destinó y finalmente se activó el modo ipv6ip. Se puede ver un ejemplo de esta configuración en los routers en la siguiente imagen.
+
+![image](https://github.com/user-attachments/assets/62f92983-c2b1-46ed-9400-3947f9aa13af)
+
+_Figura 19. Configuración protocolo Tunneling_
 
 #### 3.3.2 Configuración protocolo EIGRPv6
 
@@ -330,3 +336,5 @@ TU PARTE
 [4] J. M. Aranda, "Lecture#3-Part-2", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
 
 [5] MarkNET. Cómo habilitar el soporte de IPv6 en un Switch | SDM PREFER. (24 de enero de 2023). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=g-CmLdWMDM8
+
+[6] “Implementing Tunneling for IPv6  [Support]”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/en/US/docs/ios-xml/ios/ipv6/configuration/15-1sg/ip6-tunnel.html
