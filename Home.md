@@ -321,6 +321,22 @@ _Figura 23. Configuración redistribución_
 
 #### 3.3.5 Configuración protocolo SNMP
 
+El último protocolo que se configuró fue el SNMP para permitir la gestión de las intranets de Bogotá y de Madrid. Para hacer la configuración de este protocolo de gestión se activaron las comunidades de "read only" y "read write" de SNMP en los routers R1_BOG y R2_ESP con los siguientes comandos:
+
+snmp-server community public RO
+
+snmp-server community private RW
+
+Después, se debe activar el protocolo en los dispositivos que se quieran administrar también, es decir en todos los computadores personales. El procedimiento para hacer esta configuración consiste en entrar a la aplicación de MIB browser en el Desktop de cada computador y una vez ahí adentro, entrar en la opción de "Advanced..." para ingresar la dirección IPv6 del la puerta de enlace para ese computador, el puerto, los nombres de la comunidades "read only" y "read wite" (asignados antes en el router) y la versión del protocolo SNMP. Una vez habiendo ingresado esta configuración se puede seguir la ruta que se observa en la Figura 25. para utilizar los comandos set y get.
+
+![image](https://github.com/user-attachments/assets/450a8501-1a67-442a-8515-e904b45d1eda)
+
+_Figura 24. Configuración protocolo SNMP_
+
+![image](https://github.com/user-attachments/assets/494b8c55-109b-4681-8f08-015e10911cc2)
+
+_Figura 25. Uso del protocolo SNMP_
+
 #### 3.3.6 Access lists
 
 ### 3.4 Creación y configuración de la solución "Tracker"
@@ -376,3 +392,5 @@ TU PARTE
 [7] “Introducción a EIGRP”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.html
 
 [8] J. M. Aranda, "Lecture#4-Part-2", Routing. Slides, Chía, Colombia, Content Library.
+
+[9] José Leal. Configuración SNMP - Packet Tracer. (12 de mayo de 2020). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xiBbMZPZjmQ
