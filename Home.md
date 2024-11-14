@@ -20,13 +20,13 @@ Intranet Bogota
 
 _Figura 2. Intranet Bogota_
 
->1.  Dispositivos de red
-> > * 3 Switch - Capa 2
-> > * 1 Router - Capa 3
->2. Nodos
-> > * Servidor
-> > * 4 Desktop
-> > * 2 Impresoras 
+1.  Nodos intermedios:
+    * 3 Switch - Capa 2
+    * 1 Router - Capa 3
+2. Nodos terminales:
+   * Servidor
+   * 4 Desktop
+   * 2 Impresoras 
 
 DMZ
 
@@ -34,11 +34,11 @@ DMZ
 
 _Figura 3. DMZ_
 
->1.  Dispositivos de red
-> > * 1 Switch - Capa 2
-> > * 1 Router - Capa 3
->2. Nodos
-> > * 3 Servidores
+1.  Nodos intermedios:
+    * 1 Switch - Capa 2
+    * 1 Router - Capa 3
+2. Nodos terminales:
+   * 3 Servidores
 
 Intranet MAD
 
@@ -46,13 +46,13 @@ Intranet MAD
 
 _Figura 4. Intranet MAD_
 
->1.  Dispositivos de red
-> > * 2 Switch - Capa 2
-> > * 1 Multilayer Switch - Capa 3
-> > * 1 Router- Capa 3
->2. Nodos
-> > * 4 Desktop
-> > * 2 Impresoras 
+1.  Nodos intermedios:
+    * 2 Switch - Capa 2
+    * 1 Multilayer Switch - Capa 3
+    * 1 Router- Capa 3
+2. Nodos terminales:
+   * 4 Desktop
+   * 2 Impresoras 
 
 Internet IPv4
 
@@ -60,8 +60,8 @@ Internet IPv4
 
 _Figura 5. Internet IPv4_
 
->1.  Dispositivos de red
-> > * 4 Router - Capa 3
+1.  Nodos intermedios:
+    * 4 Router - Capa 3
 
 
 
@@ -111,7 +111,7 @@ RACK 4
 * ISP_Esp
 * Patch Panel - Interconexion 4
 
-No todos los elementos que estan en el rack fueron usados en este proyecto como fue el caso del patch panel A y el Sitch Unisabana, se uso el Patch Panel B el cual se uso para este proyecto
+No todos los elementos que estan en el rack fueron utilizados en este proyecto como fue el caso del patch panel A y el Switch Unisabana. se uso el Patch Panel B el cual se uso para este proyecto
 
 ![image](https://github.com/user-attachments/assets/0ca3a178-1971-4157-a003-f4a4f96de3d1)
 ![image](https://github.com/user-attachments/assets/ac63c70b-2fc6-4fc0-97b3-01e0a55adc1c)
@@ -135,4 +135,21 @@ En este proyecto también se hizo uso de las redes VLAN, que es la subdivisión 
 
 #### 2.3.1 Subneteo
 
+![WhatsApp Image 2024-11-14 at 11 57 11_6ba465eb](https://github.com/user-attachments/assets/b22cd74e-0d27-4acc-9746-5d9c319f90a4)
+
+_Figura 10. Tabla de subneteo_
+
 #### 2.3.2 Direccionamiento
+
+Teniendo en cuenta el subneteo realizado y la asignación de VLANs a los dispositivos en la red empresarial que se puede observar en la Figura 1., se procedió a hacer la asignación de los protocolos de internet. En el caso de la internet, debido a que funciona con el protocolo IPv4 se hizo la asignación de direcciones IPv4 y máscaras de subred en la interfaces necesarias de los routers. Por otro lado, para los demás dispositivos e interfaces de la red que se encuentran fuera de la internet se hicieron asignaciones dinámicas y estáticas del protocolo IPv6. Estas asignaciones incluyeron las direcciones IPv6 con su prefijo, puertas de enlace predeterminadas y dirección IPv6 del servidor DNS en donde fuera pertinente. Sin embargo, antes de hacer estas asignaciones en la simulación de Cisco Packet Tracer, se realizo una tabla de direccionamiento con toda la información, con el fin de planear con anterioridad y tener la información organizada para evitar posibles errores a la hora de configurar los dispositivos. 
+
+![WhatsApp Image 2024-11-14 at 13 13 05_f56c63fb](https://github.com/user-attachments/assets/258bd3b2-1a27-48d2-97e3-a48aeab38a39)
+![WhatsApp Image 2024-11-14 at 13 13 34_3c07c12f](https://github.com/user-attachments/assets/a19220a5-4563-4bac-8274-fa28eab2e6d9)
+
+_Figura 11. Tabla de direccionamiento_
+
+Vale la pena aclarar que los únicos dispositivos que se configuraron con protocolos de asignación dinámica fueron todos los nodos terminales, exceptuando los servidores, lo cuales debían tener una dirección IP conocida para poder acceder a ellos. Para la asignación dinamica se utilizó Stateless SLAAC con servidor DHCP debido a que, por un lado, no era necesario llevar una trazabilidad de la asignación de direcciones IPv6 y por otro, era algo fundamental poder asignarles puertas de enlace predeterminadas y direcciones IPv6 del servidor DNS a los dispositivos. Por esta razón, estos dispositivos no tienen una dirección IPv6 asignada sino que tienen un mensaje como "Asignación_dinámica VLAN #". Aunque los prefijos, las puertas de enlace y direcciones de DNS sean constantes, las direcciones IPv6 no lo son. 
+
+## 3. Configuración y verificación
+
+### 3.1 Configuración básica
