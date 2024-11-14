@@ -285,7 +285,7 @@ El túnel se configuró como un túnel manual en el que se asignaron de forma es
 
 Se encontraron dos desafíos en el planteamiento de este proyecto para la parte del enrutamiento a través de la internet. Por un lado, era necesario utilizar protocolos tanto para IPv4 como para IPv6, pero además, uno de los requerimientos del proyecto buscaba que pudieran coexistir dos protocolos de enrutamiento diferentes dentro de la misma red. Por esta razón, se utilizaron tres protocolos, entre ellos el EIGRPv6, que se explica en esta sección. 
 
-El protocolo de enrutamiento EIGRPv6 se aplicó en todas las interfaces del router R1_BOG y en todas las interfaces del R2_ESP pero al mismo tiempo, también se implemento en las interfaces de los routers ISP_BOG e ISP_ESP que se conectan con los routers R1_BOG y R2_ESP respectivamente. EIGRP es un protocolo que utiliza el algoritmo distance vector para encontrar la mejor ruta y es ideal para redes o partes de la red relativamente simples. Esto se debe a que por una parte, este protocolo tiene una configuración más simple y rápida, por lo que se enfoca en cosas más simples como optimizar el tráfico, sin tener otros factores a tomar en cuenta como por ejemplo, las áreas de OSPF. Por estas razones, se eligió el protocolo EIGRPv6 para esta sección de la red que es un poco más simple que la parte de la internet. 
+El protocolo de enrutamiento EIGRPv6 se aplicó en todas las interfaces del router R1_BOG y en todas las interfaces del R2_ESP pero al mismo tiempo, también se implemento en las interfaces de los routers ISP_BOG e ISP_ESP que se conectan con los routers R1_BOG y R2_ESP respectivamente. EIGRP es un protocolo que utiliza el algoritmo distance vector para encontrar la mejor ruta y es ideal para redes o partes de la red relativamente simples. Esto se debe a que por una parte, este protocolo tiene una configuración más simple y rápida, por lo que se enfoca en cosas más simples como optimizar el tráfico, sin tener otros factores a tomar en cuenta como por ejemplo, las áreas de OSPF. Por estas razones, se eligió el protocolo EIGRPv6 para esta sección de la red que es un poco más simple que la parte de la internet. [6]
 
 Para hacer la configuración del protocolo simplemente se le asignó un identificador a cada uno de los routers en donde se configuró y se activó con el comando no shutdown. Después se procedió a aplicar el protocolo en cada una de las interfaces establecidas anteriormente.
 
@@ -295,7 +295,25 @@ _Figura 20. Configuración protocolo EIGRPv6_
 
 #### 3.3.3 Configuración protocolo OSPFv2 y OSPF
 
+Para cumplir con el requerimiento de coexistencia entre dos protocolos de enrutamiento diferentes, se aplicó el protocolo OSPFv2 en las interfaces del túnel de los routers ISP_BOG e ISP_ESP. Esto se hizo ya que el protocolo OSPF es más adecuado para redes más grandes o complicadas debido a que, aunque pueda demorarse más en converger por lo que utiliza el algoritmo de Dijkstra, tiene una alta escalabilidad y un control más detallado. [8]
+
+En el caso de IPv6, el protocolo OSPFv2 se configura nuevamente asignándole un identificador al router y luego asignando el protocolo a las interfaces de los routers que lo deber utilizar. Sin embargo, una diferencia con la configuración de EIGRPv6 es que, en este caso, al asignar el protocolo a una interfaz, también se debe determinar el área a la cual va a pertenecer. Los comandos para esta configuración se pueden ver en la siguiente imagen.
+
+![image](https://github.com/user-attachments/assets/4ec78f90-fd86-4ba4-992a-d26c003a97e2)
+
+![image](https://github.com/user-attachments/assets/b13cb008-f0ae-42b2-b9d2-6fba76edacc5)
+
+_Figura 21. Configuración protocolo OSPFv2_
+
+Por otro lado, en la internet que esta configurada completamente en IPv4 se configuró el protocolo OSPF, por las mismas razones que ya se dieron al comienzo de esta sección. Sin embargo, la configuración del protocolo OSPF difiere un poco del protocolo OSPFv2. En el caso de IPv4, el protocolo no se tiene que asignar a ninguna interfaz en especifico sino que dentro de la misma configuración se le dice a través de cuales interfaces debe funcionar según sus direcciones IP. Esto se puede ver más claramente en la Figura 22.
+
+![image](https://github.com/user-attachments/assets/f8b83f4d-cf3c-4f2c-aae2-1ab6a8b77444)
+
+_Figura 22. Configuración protocolo OSPF_
+
 #### 3.3.4 Redistribución
+
+
 
 #### 3.3.5 Configuración protocolo SNMP
 
@@ -352,3 +370,5 @@ TU PARTE
 [6] “Implementing Tunneling for IPv6  [Support]”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/en/US/docs/ios-xml/ios/ipv6/configuration/15-1sg/ip6-tunnel.html
 
 [7] “Introducción a EIGRP”. Cisco. Accedido el 14 de noviembre de 2024. [En línea]. Disponible: https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.html
+
+[8] J. M. Aranda, "Lecture#4-Part-2", Routing. Slides, Chía, Colombia, Content Library.
