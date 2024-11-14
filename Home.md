@@ -161,7 +161,7 @@ En segundo lugar, a los servidores se les asignó de manera estática sus direcc
 
 Como tercer y ultimo paso de la configuración básica, se activo la asignación automática de los demás nodos terminales para que recibieran esta misma información pero de manera dinámica como ya se explicó anteriormente.
 
-### 3.1.1 Configuración básica de switches y routers
+#### 3.1.1 Configuración básica de switches y routers
 
 
 
