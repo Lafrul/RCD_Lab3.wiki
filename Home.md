@@ -664,6 +664,13 @@ _Figura 48. PDU details_
 
 Como se puede notar en la _Figura 47. Ping_ la conexión entre los dos fue exitosa y la _Figura 48. PDU details_ nos muestra el método de tunneling nos muestra la encapsulación del paquete IPv6 en un paquete IPv4 para poder transpórtalo en por medio del internet.
 
+## 5. Conclusiones, retos y recomendaciones
+
+En conclusión de este proyecto se lograron la mayoría de los objetivos deseados, desde el uso del método tunneling, las restricciones de acceso a las paginas web de los usuarios que estén conectados a la red INTRANET_BOG donde solo pueden acceder a la pagina por medio del puerto 443 y no por el puerto 80, solo los invitados pueden acceder por medio del puerto 80, y en la red INTRANET los usuarios solo pueden acceder a la pagina web por medio del puerto 443.
+
+Algunos retos técnicos presentados a la hora de la realización de este proyecto fue la comunicación entre el resto de las redes y el Server_Tracker, donde el problema era que el servidor no tenia una IPv6 asignada el cual justamente estaba causando este problema.
+
+Otro reto técnico que se presento fue la realización de la "Tracker App", la cual finalmente se pudo desarrollar, pero desafortunadamente no se pudo implementar en CISCO Packet Tracer por razones aun desconocidas, pero una causa probable sea que el ambiente de programming de cisco no soporte el uso de algunas librerías al desarrollar esta app.
 
 ## Referencias
 
