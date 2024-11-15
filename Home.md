@@ -359,9 +359,33 @@ TU PARTE
 
 #### 3.5.1 Verificación routers y switches
 
+Para hacer una verificación general de la configuración de los routers, switches y multilayer switch, nuevamente se ingresó al CLI de cada uno de los dispositivos y se ejecutó el comando "show running-config" el cual muestra la configuración completa incluyendo interfaces, protocolos, listas de acceso, entre otros. A continuación se pueden observar ejemplos de como se ven las configuraciones de un router un switch y el multilayer switch.
+
+![image](https://github.com/user-attachments/assets/48d1cbbe-6405-46e6-b8bb-9a4f17788349)
+
+_Figura 28. Verificación general de un router_
+
+![image](https://github.com/user-attachments/assets/ffcfda9d-7c17-4372-be81-51cac00e8ee1)
+
+_Figura 29. Verificación general de un switch_
+
+![image](https://github.com/user-attachments/assets/f723c40d-2bfe-483d-81c7-a92686f18a54)
+
+_Figura 30. Verificación general de un multilayer switch_
+
+Los resultados de estas configuraciones se compararon despues con la tabla de direccionamiento para comprobar que todo estuviera correcto.
+
 #### 3.5.2 Verificación stateless SLAAC con servidor DHCP
 
+La verificación del protocolo de asignación dinámica de stateless SLAAC con servidor DHCP se hizo revisando detalladamente la configuración IP de cada uno de los dispositivos utilizaban ese servicio. Se revisó que cada host perteneciera a la VLAN correcta y que tanto el prefijo, la puerta de enlace y la dirección del servidor DNS estuvieran bien también. A continuación se ve un ejemplo de la verificación realizada.
+
+![image](https://github.com/user-attachments/assets/996cd752-3acc-4549-9d9a-feaed3640c15)
+
+_Figura 31. Verificación información de direccionamiento hosts_
+
 #### 3.5.3 Verificación VLANs
+
+
 
 #### 3.5.4 Verificación conectividad entre VLANs
 
