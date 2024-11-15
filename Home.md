@@ -449,9 +449,27 @@ _Figura 40. Verificación comunicación a través de la internet_
 
 #### 3.5.8 Verificación protocolo SNMP
 
+Para probar el funcionamiento del protocolo SNMP en los computadores de la red se siguió la ruta que se ve en la siguiente imagen y se utilizaron tanto el comando get como el set. Al no dar ningún error, se comprobó que este estaba funcionando correctamente.
 
+![image](https://github.com/user-attachments/assets/494b8c55-109b-4681-8f08-015e10911cc2)
+
+_Figura 41. Verificación protocolo SNMP_
 
 #### 3.5.9 Verificación access lists
+
+Además, también se verificó que las listas de acceso estuvieran funcionando correctamente. Para esto, primero, se intento abrir la página web lfcz.net con el protocolo https desde un computador de la VLAN Internal y otro de la VLAN Guest, y luego, se hizo lo mismo con el protocolo http. Finalmente, también se hizo la misma prueba intentando usar el comando get del protocolo SNMP desde los dos computadores. Los resultados de estas pruebas se pueden ver a continuación.
+
+![image](https://github.com/user-attachments/assets/4f519343-e8bd-4e91-bc98-473389a1b4a7)
+
+_Figura 42. Verificación access list con https_
+
+![image](https://github.com/user-attachments/assets/029e8f8b-f807-4326-9fed-b5ed6186e525)
+
+_Figura 43. Verificación access list con http_
+
+![image](https://github.com/user-attachments/assets/710d77b3-0156-4ed3-b539-525ea1137ae3)
+
+_Figura 44. Verificación access list con SNMP_
 
 #### 3.5.10 Verificación "Tracker"
 
