@@ -407,9 +407,27 @@ _Figura 34. Verificación conectividad diferentes VLANs_
 
 #### 3.5.5 Verificación servidores web y DNS
 
+Para verificar el funcionamiento de los servidores web y DNS se ingresó a la pagina web lfcz.net desde uno de los computadores. Al ingresar la url y si todo esta funcionando de la manera correcta, el computador debe enviar un mensaje al servidor DNS en busca de la traducción del dominio y al tener la traducción, llega al servidor web y le permite al usuario ver la página web.
 
+![image](https://github.com/user-attachments/assets/26194766-c062-42f9-acfb-6e6cdc27fb1c)
+
+_Figura 35. Verificación pagina web_
 
 #### 3.5.6 Verificación Tunneling
+
+Para la verificación del funcionamiento correcto del túnel, primero se reviso la configuración en los routers y luego, se verifico que los paquetes estuvieran siendo encapsulados a la hora de enviarse utilizando un PDU.
+
+![image](https://github.com/user-attachments/assets/6ea94abe-7a91-4fbf-9876-0e0142e19686)
+
+_Figura 36. Verificación configuración túnel ISP_BOG_
+
+![image](https://github.com/user-attachments/assets/418d2102-7895-4268-9df4-58bd408c2370)
+
+_Figura 37. Verificación configuración túnel ISP_ESP_
+
+![image](https://github.com/user-attachments/assets/1effa799-35a7-47a9-90da-47e0893fe295)
+
+_Figura 38. Verificación encapsulamiento túnel_
 
 #### 3.5.7 Verificación protocolos de enrutamiento
 
