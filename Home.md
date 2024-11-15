@@ -385,11 +385,29 @@ _Figura 31. Verificación información de direccionamiento hosts_
 
 #### 3.5.3 Verificación VLANs
 
+Para verificar que la asignación de VLANs fuera correcta se utilizó el comando show vlan brief en cada uno de los switches de la red empresarial y nuevamente se comparó el resultado con la tabla ed direccionamiento. La repuesta del comando se ve como la siguiente imagen.
 
+![image](https://github.com/user-attachments/assets/33e95ef0-7209-4ab1-a513-94f742dd2df3)
+
+_Figura 32. Verificación asignación de VLANs_
 
 #### 3.5.4 Verificación conectividad entre VLANs
 
+Primero que todo, se verificó que los dispositivos dentro de una misma VLAN se pudieran comunicar entre sí. Esta verificación se realizó utilizando el el comando TCP/IP ping, como se puede ver a continuación. Debido a que este comando envía paquetes ICMP eco y espera una respuesta, se sabe que hay comunicación si el resultado del comando muestra que obtuvo respuestas y no hubo perdidas. 
+
+![image](https://github.com/user-attachments/assets/6e12aa90-6d56-4e13-ab25-c4d95b49ac45)
+
+_Figura 33. Verificación conectividad dentro de la misma VLAN_
+
+En segundo lugar, también se utilizó el mismo comando ping para verificar que hubiera conectividad entre VLANs diferentes. Además, al verificar la conectividad entre dos VLANs, también se comprobó si tienen acceso a su puerta de enlace predeterminada, ya que los paquetes tuvieron que haber pasado por ahí para salir de una VLAN y entrar a la otra. El resultado de este proceso se puede observar en la siguiente imagen.
+
+![image](https://github.com/user-attachments/assets/30e6d158-f630-42ce-be99-b73c77e70c3e)
+
+_Figura 34. Verificación conectividad diferentes VLANs_
+
 #### 3.5.5 Verificación servidores web y DNS
+
+
 
 #### 3.5.6 Verificación Tunneling
 
