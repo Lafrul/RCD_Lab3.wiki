@@ -140,7 +140,7 @@ El subneteo en IPv6 es mucho mas sencillo de hacer logicamente en IPv6 que en IP
 
 ![image](https://github.com/user-attachments/assets/42c256e2-b615-46f2-a69b-4c665299ecd2)
 
-_Figura 10. Estructura IPv6_
+_Figura 10. Estructura IPv6_[11]
 
 Como se puede observar en la _Figura 10. Estructura IPv6_, la IPv6 esta dividida en 3 partes, la parte del prefijo de enrutamiento global, la parte de las subredes, y por ultimo la ID de Interfaz, donde ese ultimo son para asignar las IPv6 a los dispositivos conectados a la red.
 
@@ -693,3 +693,5 @@ Otro reto técnico que se presento fue la realización de la "Tracker App", la c
 [9] José Leal. Configuración SNMP - Packet Tracer. (12 de mayo de 2020). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xiBbMZPZjmQ
 
 [10] Cisco, "IPv6 Access Control Lists", Cisco Systems, Aug. 17, 2023. [Online]. Available: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_data_acl/configuration/xe-16/sec-data-acl-xe-16-book/ip6-acls-xe.html 
+
+[11] Fundamentos de IPv6 – Parte 2 |. (s.f.). Fundamentos de IPv6 – Parte 2 |. https://www.w0lff4ng.org/fundamentos-de-ipv6-parte-2/
