@@ -520,35 +520,21 @@ Cabe recalcar que este código se tenia que ejecutar en el también de cisco pac
 
 ### 3.5 Verificación
 
-Lamentablemente el "Tracker App" y el "Tracker Replay" por razones desconocidas por el momento no funciono en cisco packet tracer, ya que no se pudo ejecutar en cisco packet tracer, se hará una demostración de como debería funcionar el código por medio de replit
-
-![image](https://github.com/user-attachments/assets/18407385-45b9-4e3d-b320-444a73ab0bac)
-
-_Figura 28. Activacion Tracker Replay_
-
-como se puede ver en la _Figura 28. Verificación Tracker App, Activacion_ se debe activar primero el server para que este habrá el puerto de recepción de la información y luego si ejecutar la otra app para enviar los mensajes
-
-![image](https://github.com/user-attachments/assets/9eddf04b-83ae-4383-bc40-58e7bdf823c5)
-
-_Figura 29. Verificación Tracker App_
-
-Y como se puede observar en _Figura 29. Verificación Tracker App_ esto es lo que debería suceder en el apartado de programing de cisco packet tracer.
-
 #### 3.5.1 Verificación routers y switches
 
 Para hacer una verificación general de la configuración de los routers, switches y multilayer switch, nuevamente se ingresó al CLI de cada uno de los dispositivos y se ejecutó el comando "show running-config" el cual muestra la configuración completa incluyendo interfaces, protocolos, listas de acceso, entre otros. A continuación se pueden observar ejemplos de como se ven las configuraciones de un router un switch y el multilayer switch.
 
 ![image](https://github.com/user-attachments/assets/48d1cbbe-6405-46e6-b8bb-9a4f17788349)
 
-_Figura 30. Verificación general de un router_
+_Figura 28. Verificación general de un router_
 
 ![image](https://github.com/user-attachments/assets/ffcfda9d-7c17-4372-be81-51cac00e8ee1)
 
-_Figura 31. Verificación general de un switch_
+_Figura 29. Verificación general de un switch_
 
 ![image](https://github.com/user-attachments/assets/f723c40d-2bfe-483d-81c7-a92686f18a54)
 
-_Figura 32. Verificación general de un multilayer switch_
+_Figura 30. Verificación general de un multilayer switch_
 
 Los resultados de estas configuraciones se compararon despues con la tabla de direccionamiento para comprobar que todo estuviera correcto.
 
@@ -558,7 +544,7 @@ La verificación del protocolo de asignación dinámica de stateless SLAAC con s
 
 ![image](https://github.com/user-attachments/assets/996cd752-3acc-4549-9d9a-feaed3640c15)
 
-_Figura 33. Verificación información de direccionamiento hosts_
+_Figura 31. Verificación información de direccionamiento hosts_
 
 #### 3.5.3 Verificación VLANs
 
@@ -566,7 +552,7 @@ Para verificar que la asignación de VLANs fuera correcta se utilizó el comando
 
 ![image](https://github.com/user-attachments/assets/33e95ef0-7209-4ab1-a513-94f742dd2df3)
 
-_Figura 34. Verificación asignación de VLANs_
+_Figura 32. Verificación asignación de VLANs_
 
 #### 3.5.4 Verificación conectividad entre VLANs
 
@@ -574,13 +560,13 @@ Primero que todo, se verificó que los dispositivos dentro de una misma VLAN se 
 
 ![image](https://github.com/user-attachments/assets/6e12aa90-6d56-4e13-ab25-c4d95b49ac45)
 
-_Figura 35. Verificación conectividad dentro de la misma VLAN_
+_Figura 33. Verificación conectividad dentro de la misma VLAN_
 
 En segundo lugar, también se utilizó el mismo comando ping para verificar que hubiera conectividad entre VLANs diferentes. Además, al verificar la conectividad entre dos VLANs, también se comprobó si tienen acceso a su puerta de enlace predeterminada, ya que los paquetes tuvieron que haber pasado por ahí para salir de una VLAN y entrar a la otra. El resultado de este proceso se puede observar en la siguiente imagen.
 
 ![image](https://github.com/user-attachments/assets/30e6d158-f630-42ce-be99-b73c77e70c3e)
 
-_Figura 36. Verificación conectividad diferentes VLANs_
+_Figura 34. Verificación conectividad diferentes VLANs_
 
 #### 3.5.5 Verificación servidores web y DNS
 
@@ -588,7 +574,7 @@ Para verificar el funcionamiento de los servidores web y DNS se ingresó a la pa
 
 ![image](https://github.com/user-attachments/assets/26194766-c062-42f9-acfb-6e6cdc27fb1c)
 
-_Figura 37. Verificación pagina web_
+_Figura 35. Verificación pagina web_
 
 #### 3.5.6 Verificación Tunneling
 
@@ -596,15 +582,15 @@ Para la verificación del funcionamiento correcto del túnel, primero se reviso 
 
 ![image](https://github.com/user-attachments/assets/6ea94abe-7a91-4fbf-9876-0e0142e19686)
 
-_Figura 38. Verificación configuración túnel ISP_BOG_
+_Figura 36. Verificación configuración túnel ISP_BOG_
 
 ![image](https://github.com/user-attachments/assets/418d2102-7895-4268-9df4-58bd408c2370)
 
-_Figura 39. Verificación configuración túnel ISP_ESP_
+_Figura 37. Verificación configuración túnel ISP_ESP_
 
 ![image](https://github.com/user-attachments/assets/1effa799-35a7-47a9-90da-47e0893fe295)
 
-_Figura 40. Verificación encapsulamiento túnel_
+_Figura 38. Verificación encapsulamiento túnel_
 
 #### 3.5.7 Verificación protocolos de enrutamiento
 
@@ -616,13 +602,13 @@ Para verificar la correcta configuración de los protocolos de enrutamiento, nue
 
 ![image](https://github.com/user-attachments/assets/b4b5a172-4d65-4889-917e-9e1837a14b05)
 
-_Figura 41. Verificación configuración protocolos de enrutamiento_
+_Figura 39. Verificación configuración protocolos de enrutamiento_
 
 Además, para confirmar que pudiera haber paso de paquetes desde un lado de la internet al otro, se utilizó el comando ping desde un computador de la intranet de Madrid hasta el servidor web y se revisó que no hubieran perdidas de paquetes.
 
 ![image](https://github.com/user-attachments/assets/708c9e03-6f8c-4657-b530-325857de0515)
 
-_Figura 42. Verificación comunicación a través de la internet_
+_Figura 40. Verificación comunicación a través de la internet_
 
 #### 3.5.8 Verificación protocolo SNMP
 
@@ -630,7 +616,7 @@ Para probar el funcionamiento del protocolo SNMP en los computadores de la red s
 
 ![image](https://github.com/user-attachments/assets/494b8c55-109b-4681-8f08-015e10911cc2)
 
-_Figura 43. Verificación protocolo SNMP_
+_Figura 41. Verificación protocolo SNMP_
 
 #### 3.5.9 Verificación access lists
 
@@ -638,27 +624,46 @@ Además, también se verificó que las listas de acceso estuvieran funcionando c
 
 ![image](https://github.com/user-attachments/assets/4f519343-e8bd-4e91-bc98-473389a1b4a7)
 
-_Figura 44. Verificación access list con https_
+_Figura 42. Verificación access list con https_
 
 ![image](https://github.com/user-attachments/assets/029e8f8b-f807-4326-9fed-b5ed6186e525)
 
-_Figura 45. Verificación access list con http_
+_Figura 43. Verificación access list con http_
 
 ![image](https://github.com/user-attachments/assets/710d77b3-0156-4ed3-b539-525ea1137ae3)
 
-_Figura 46. Verificación access list con SNMP_
+_Figura 44. Verificación access list con SNMP_
 
 #### 3.5.10 Verificación "Tracker"
 
-TU PARTE
+Lamentablemente el "Tracker App" y el "Tracker Replay" por razones desconocidas por el momento no funciono en cisco packet tracer, ya que no se pudo ejecutar en cisco packet tracer, se hará una demostración de como debería funcionar el código por medio de replit
+
+![image](https://github.com/user-attachments/assets/18407385-45b9-4e3d-b320-444a73ab0bac)
+
+_Figura 45. Activacion Tracker Replay_
+
+como se puede ver en la _Figura 28. Verificación Tracker App, Activacion_ se debe activar primero el server para que este habrá el puerto de recepción de la información y luego si ejecutar la otra app para enviar los mensajes
+
+![image](https://github.com/user-attachments/assets/9eddf04b-83ae-4383-bc40-58e7bdf823c5)
+
+_Figura 46. Verificación Tracker App_
+
+Y como se puede observar en _Figura 29. Verificación Tracker App_ esto es lo que debería suceder en el apartado de programing de cisco packet tracer.
 
 ## 4. Resultados y análisis
 
+Como se pudo observar a los largo de este proyecto los resultados y verificaciones de varias de las funciones de este proyecto ya se han llevado a cabo en las secciones anteriores y en este apartado se llevara a cabo la verificación y análisis de la comunicación entre la red INTRANET_BOG y INTRANET_MAD por medio de ping desde el PC4 que esta en la INTRANTE_BOG al PC5 que esta en la INTRANET_MAD.
 
+![image](https://github.com/user-attachments/assets/69f9b1f8-50eb-41f8-8215-fefc37c977d1)
 
-## 5. Conclusiones, retos y recomendaciones
+_Figura 47. Ping_
 
-TU PARTE
+![image](https://github.com/user-attachments/assets/b070a70d-c99b-4f9d-8d81-1b47d631be08)
+
+_Figura 48. PDU details_ 
+
+Como se puede notar en la _Figura 47. Ping_ la conexión entre los dos fue exitosa y la _Figura 48. PDU details_ nos muestra el método de tunneling nos muestra la encapsulación del paquete IPv6 en un paquete IPv4 para poder transpórtalo en por medio del internet.
+
 
 ## Referencias
 
