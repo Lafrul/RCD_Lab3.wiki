@@ -132,6 +132,114 @@ En este proyecto también se hizo uso de las redes VLAN, que es la subdivisión 
 
 #### 2.3.1 Subneteo
 
+Como se explico en la sección anterior, se van a necesito hacer unas cuantas VLAN para las redes Intranet Bogotá y Intranet Madrid.
+
+Para las VLAN de Intranet Bogota se tenia el siguiente espacio de direccionamiento 2001:1200:A13::/48.
+
+El subneteo en IPv6 es mucho mas sencillo de hacer logicamente en IPv6 que en IPv4; para hacer subneteo en IPv6 se tiene que tener en cuenta algo y es la estructura de IPv6.
+
+![image](https://github.com/user-attachments/assets/42c256e2-b615-46f2-a69b-4c665299ecd2)
+
+_Figura 10. Estructura IPv6_
+
+Como se puede observar en la _Figura 10. Estructura IPv6_, la IPv6 esta dividida en 3 partes, la parte del prefijo de enrutamiento global, la parte de las subredes, y por ultimo la ID de Interfaz, donde ese ultimo son para asignar las IPv6 a los dispositivos conectados a la red.
+
+Ahora para la intarnet Bogota se necesitaron 4 VLAN, la VLAN Guest, la VLAN Internal, La VLAN server, print y por ultimo la VLAN nativa.
+
+Como se había dicho anteriormente la asignación de las VLAN en IPv6 es mas fácil que en IPv4 ya que en IPv6 tenemos un espacio específicamente para la asignación de subredes, que es en el cuarto hextecto, para separar un subred simplemente se le aumentan los valores para cambiar entre subredes, por ejemplo
+
+2001:1200:A13:0::/64 VLAN 1
+
+2001:1200:A13:1::/64 VLAN 2
+
+Ya esas dos son dos subredes diferentes, y se puede ir aumentando hasta F, ya IPv6 trabaja en el sistema hexadecimal, ahora como se puede observar el numero que antes era 48 cambio a 64 y eso es porque ahora se esta usando el 4 hexteto, ahora la cantidad de subredes que se pueden hacer de este espacio de direccionamiento es de 4^16, que es la misma cantidad de direcciones que hay en IPv4.
+
+Ahora las subredes que se seleccionaron fueron las siguientes
+
+2001:1200:A13:0::/64 VLAN 1
+
+2001:1200:A13:1::/64 VLAN 2
+
+2001:1200:A13:2::/64 VLAN 3
+
+2001:1200:A13:3::/64 VLAN 4
+
+2001:1200:A13:4::/64 VLAN 5
+
+2001:1200:A13:5::/64 VLAN 6
+
+2001:1200:A13:6::/64 VLAN 7
+
+2001:1200:A13:7::/64 VLAN 8
+
+se selecciono la VLAN 1, para Guest, la VLAN 2 para internal, la VLAN 3 para Server, Print y por ultimo la VLAN 4 para Native.
+
+Ahora para la intranet Madrid se tenia el siguiente espacio de direccionamiento, 2001:1200:B23::/48.
+
+Entonces con el mismo procedimiento que se hizo con la intranet Bogota, se hizo la seleccion para las VLAN Guest, Internal, Server Print y Native de la intranet Madrid.
+
+Dando como resultado las siguientes subredes
+
+2001:1200:B13:0::/64 VLAN 1
+
+2001:1200:B13:1::/64 VLAN 2
+
+2001:1200:B13:2::/64 VLAN 3
+
+2001:1200:B13:3::/64 VLAN 4
+
+2001:1200:B13:4::/64 VLAN 5
+
+Se elijiero respectivamente La VLAN 2 para GUEST, la VLAN 3 para INTERNAL, la VLAN 4 para Server, Printer y la VLAN 5 para NATIVE.
+
+Ahora se necesito también hacer subneteo a la IP para los router ya que estos trabajan bajo IPv4 y necesitamos una conexión de punto a punto entre los router así que se necesitaron un total de 5 subredes con 2 IPv4 disponibles para la conexión punto a punto del espacio de direccionamiento 193.0.3.0/24.
+
+Ya que se necesitaron 2 IPv4 disponibles, se convirtió ese numero a bits lo cual dio el siguiente resultado:
+
+2 = 10 
+
+Solo se necesito un total de 2 bits de la red; nuestra mascara de subred es 255.255.255.0 y si cuando se paso a bits dio el siguiente resultado:
+
+255.255.255.0 = 11111111.11111111.11111111.00000000
+
+y ya que solo se necesitan 2 bits la nueva mascara de red fue la siguiente
+
+255.255.255.252. 11111111.11111111.11111111.11111100
+
+y los incrementos entre subredes fue de 4 dando las siguientes subredes para las conexiones punto a punto.
+
+193.0.3.0/30. -> 193.0.3.3/30.
+
+193.0.3.4/30. -> 193.0.3.7/30.
+
+193.0.3.8/30. -> 193.0.3.11/30.
+
+193.0.3.16/30. -> 193.0.3.19/30.
+
+Las IPv4 resultantes fueron las 5 IPv4 que se usaron en las conexiones punto a punto entre los router.
+
+Ahora para la el subneteo de la red DMZ y ISP_BOG se uso el espacio de direccionamiento 2001:1200:C13::/48
+
+donde se le asigno el espacio de direccionamiento DMZ la subred 2001:1200:C13::/64 y para el enlace con ISP_BOG se asignaron las siguientes espacios de direccionamiento
+
+2001:1200:C13:1::/64 -> enlace
+
+2001:1200:C13:2::/64 -> Túnel
+
+Para poder hacer tunneling se necesita que uno de los ISP_BOG sea dual stack para hacer eso.
+
+Ahora para el enlace de ISP_ESP se uso el siguiente espacio de direccionamiento 2001:1200:D23::/48 se dividió de la siguiente manera para el enlace y el túnel:
+
+2001:1200:D23::/64 -> Enlace
+
+2001:1200:D23:1::/64 -> Tunel
+
+Ahora por ultimo para el Loopback se tenia la IPv6 2001:1200:E23::/48 que es de uso para los router mas críticos, y se asignaron de la siguiente forma
+
+Router R1_BOG -> 2001:1200:E23::1/128
+
+Router R2_ESP -> 2001:1200:E23::2/128
+
 TU PARTE
 
 ![WhatsApp Image 2024-11-14 at 11 57 11_6ba465eb](https://github.com/user-attachments/assets/b22cd74e-0d27-4acc-9746-5d9c319f90a4)
