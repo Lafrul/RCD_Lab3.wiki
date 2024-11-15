@@ -654,7 +654,7 @@ TU PARTE
 
 ## 4. Resultados y análisis
 
-TU PARTE
+
 
 ## 5. Conclusiones, retos y recomendaciones
 
