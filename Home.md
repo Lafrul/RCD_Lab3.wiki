@@ -327,7 +327,7 @@ snmp-server community public RO
 
 snmp-server community private RW
 
-Después, se debe activar el protocolo en los dispositivos que se quieran administrar también, es decir en todos los computadores personales. El procedimiento para hacer esta configuración consiste en entrar a la aplicación de MIB browser en el Desktop de cada computador y una vez ahí adentro, entrar en la opción de "Advanced..." para ingresar la dirección IPv6 del la puerta de enlace para ese computador, el puerto, los nombres de la comunidades "read only" y "read wite" (asignados antes en el router) y la versión del protocolo SNMP. Una vez habiendo ingresado esta configuración se puede seguir la ruta que se observa en la Figura 25. para utilizar los comandos set y get.
+Después, se debe activar el protocolo en los dispositivos que se quieran administrar también, es decir en todos los computadores personales. El procedimiento para hacer esta configuración consiste en entrar a la aplicación de MIB browser en el Desktop de cada computador y una vez ahí adentro, entrar en la opción de "Advanced..." para ingresar la dirección IPv6 del la puerta de enlace para ese computador, el puerto, los nombres de la comunidades "read only" y "read wite" (asignados antes en el router) y la versión del protocolo SNMP. Una vez habiendo ingresado esta configuración se puede seguir la ruta que se observa en la Figura 25. para utilizar los comandos set y get. [9]
 
 ![image](https://github.com/user-attachments/assets/450a8501-1a67-442a-8515-e904b45d1eda)
 
@@ -338,6 +338,18 @@ _Figura 24. Configuración protocolo SNMP_
 _Figura 25. Uso del protocolo SNMP_
 
 #### 3.3.6 Access lists
+
+Algunos de los requisitos del proyecto consistían en limitar los dispositivos que pueden utilizar el protocolo SNMP y cuales dispositivos pueden utilizar https y cuales http. Para poder limitar el tráfico que entra y sale de algunos dispositivos fue necesario crear access lists en los routers R1_BOG y R2_ESP y luego asignar las listas a unas interfaces en especifico. Las listas de acceso configuradas en cada uno de los routers se hicieron con el fin de que, en ambas intranets, los dispositivos que hacen parte de la subred Internal pudieran utilizar los protocolos https y SNMP pero no http, y los que hacen parte de la subred Guest pudieran utilizar http pero no https ni SNMP. Las listas se pueden ver a continuación. [10]
+
+![image](https://github.com/user-attachments/assets/f8278bde-5500-4c82-8381-4bb97b26c238)
+
+_Figura 26. Access list R1_BOG_
+
+![image](https://github.com/user-attachments/assets/91642455-ebfd-48aa-9c32-39a9f7d148d9)
+
+_Figura 27. Access list R2_ESP_
+
+En el router R1_BOG, se les asignó la lista de acceso BOG1 a las interfases Fa0/0.2 y Fa0/0.3 y en el router R2_ESP, se les asignó la lista de acceso BOG1 a las interfases Fa0/0.2 y Fa0/0.3.
 
 ### 3.4 Creación y configuración de la solución "Tracker"
 
@@ -394,3 +406,5 @@ TU PARTE
 [8] J. M. Aranda, "Lecture#4-Part-2", Routing. Slides, Chía, Colombia, Content Library.
 
 [9] José Leal. Configuración SNMP - Packet Tracer. (12 de mayo de 2020). Accedido el 14 de noviembre de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xiBbMZPZjmQ
+
+[10] Cisco, "IPv6 Access Control Lists", Cisco Systems, Aug. 17, 2023. [Online]. Available: https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_data_acl/configuration/xe-16/sec-data-acl-xe-16-book/ip6-acls-xe.html 
