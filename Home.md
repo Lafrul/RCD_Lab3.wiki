@@ -431,7 +431,25 @@ _Figura 38. Verificación encapsulamiento túnel_
 
 #### 3.5.7 Verificación protocolos de enrutamiento
 
+Para verificar la correcta configuración de los protocolos de enrutamiento, nuevamente se utilizó el comando "show running-config" en cada uno de los routers para verificar que los protocolos estuvieran bien y que estuvieran asignados en las interfaces necesarias. A continuación se puede observar un ejemplo de esto.
+
+![image](https://github.com/user-attachments/assets/41e283db-7b1d-4b73-be77-75b5433fe57c)
+
+![image](https://github.com/user-attachments/assets/bfafb797-e32a-43a9-8a54-4acfe8a8236c)
+
+![image](https://github.com/user-attachments/assets/b4b5a172-4d65-4889-917e-9e1837a14b05)
+
+_Figura 39. Verificación configuración protocolos de enrutamiento_
+
+Además, para confirmar que pudiera haber paso de paquetes desde un lado de la internet al otro, se utilizó el comando ping desde un computador de la intranet de Madrid hasta el servidor web y se revisó que no hubieran perdidas de paquetes.
+
+![image](https://github.com/user-attachments/assets/708c9e03-6f8c-4657-b530-325857de0515)
+
+_Figura 40. Verificación comunicación a través de la internet_
+
 #### 3.5.8 Verificación protocolo SNMP
+
+
 
 #### 3.5.9 Verificación access lists
 
