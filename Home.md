@@ -489,7 +489,7 @@ TU PARTE
 
 [2] J. M. Aranda, "Lecture#5-Part-2", IPv6. Slides, Chía, Colombia, Content Library.
 
-[3] 
+[3] “¿Cómo va el despliegue de IPv6 en México y el mundo? Esto dicen expertos de ICANN, LACNIC y APNIC”. inicio | IBERO. Accedido el 15 de noviembre de 2024. [En línea]. Disponible: [https://ibero.mx/prensa/como-va-el-despliegue-de-ipv6-en-mexico-y-el-mundo-esto-dicen-expertos-de-icann-lacnic-y-apnic#:~:text=Sobre%20los%20avances%20en%20Latinoamérica,ya%20está%20en%20esta%20versión”](https://ibero.mx/prensa/como-va-el-despliegue-de-ipv6-en-mexico-y-el-mundo-esto-dicen-expertos-de-icann-lacnic-y-apnic#:~:text=Sobre%20los%20avances%20en%20Latinoam%C3%A9rica,ya%20est%C3%A1%20en%20esta%20versi%C3%B3n%E2%80%9D)
 
 [4] J. M. Aranda, "Lecture#3-Part-2", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
 
